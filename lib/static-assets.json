@@ -1,1 +1,5 @@
-{}
+{
+  "appleTouchIcon": "/__shipsite/static/apple.02bdd3c7791a33b6.png",
+  "favicon": "/favicon.svg",
+  "webManifest": "/site.webmanifest"
+}

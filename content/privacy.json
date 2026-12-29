@@ -1,6 +1,6 @@
 {
   "title": "Privacy Policy — Claude Humanizer Skill",
-  "description": "What Claude Humanizer Skill keeps: nothing from on-device rewrites, text you send for a cloud rewrite, contact-form messages, and Stripe's payment records.",
+  "description": "What Claude Humanizer Skill keeps: nothing from on-device rewrites, text you send for a cloud rewrite, contact-form messages, and the payment platform's records.",
   "h1": "Privacy Policy",
   "heroText": "This policy states what the site collects, where each kind of data goes, and how to have it removed. It was last updated 2026-12-29.",
   "ctas": [],
@@ -27,12 +27,17 @@
     {
       "id": "payments",
       "title": "Payments",
-      "body": "Payments are processed by Stripe. Card details go to Stripe and are not stored by this site. Stripe keeps the records a subscription needs: the plan, the charge amount and the date."
+      "body": "Payments are processed by Waffo. Card details go to Waffo's checkout and are not stored by this site. Waffo keeps the records a subscription needs: the plan, the charge amount and the date."
     },
     {
       "id": "cookies-and-controls",
       "title": "Cookies and your controls",
       "body": "The cookies this site sets are listed on [the cookie page](/cookies/). To have your contact messages or account deleted, write through the [contact form](/contact/) and say which address the data is tied to."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Files processed in the cloud are used for that job only and deleted as soon as it finishes. Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
     }
   ],
   "schema": {

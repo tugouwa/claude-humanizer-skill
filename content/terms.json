@@ -18,7 +18,7 @@
     {
       "id": "subscriptions",
       "title": "Subscriptions and billing",
-      "body": "Paid plans renew until cancelled. Cancellation stops the next charge and keeps your plan until the end of the period paid for. The $1 first month is a new-customer price that steps up to the regular monthly price afterward; both are shown before you buy. Refunds follow [the refund and cancellation policy](/refund/). Prices are in US dollars and processed by Stripe."
+      "body": "Paid plans renew until cancelled. Cancellation stops the next charge and keeps your plan until the end of the period paid for. The $1 first month is a new-customer price that steps up to the regular monthly price afterward; both are shown before you buy. Refunds follow [the refund and cancellation policy](/refund/). Prices are in US dollars and processed by Waffo."
     },
     {
       "id": "independence",

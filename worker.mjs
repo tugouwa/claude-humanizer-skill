@@ -19,6 +19,21 @@
 // and audio worklets). A missing manifest or an unmapped route fails open: no
 // script-src is sent for that response, with a console note so the gap is
 // observable.
+import {
+  handleRewrite,
+  handlePayPlan,
+  handlePayStatus,
+  handlePayCheckout,
+  handlePayReturn,
+  handlePayWebhook,
+  handlePayPortal,
+  handleContact,
+  handleEvents,
+  apiNotFound,
+} from "./backend/routes.mjs";
+import { handleShipsiteAuth } from "./lib/shipsite-auth.mjs";
+import { handleShipsiteRelay } from "./lib/shipsite-relay.mjs";
+import { guardCheckout } from "./lib/shipsite-checkout.mjs";
 const cspManifestCache = new WeakMap();
 
 // The site's analytics report through its own Content-Security-Policy. A
@@ -196,12 +211,72 @@ async function retainedStyle(request, response, env, ctx) {
   return response;
 }
 
+// API answers are not pages, but the platform floors still apply: HSTS and
+// nosniff on every https response, noindex on preview, and the same CSP
+// frame-ancestors rule production pages carry. Cache-Control stays no-store
+// as each route sets it.
+function apiResponse(response, request, env) {
+  const headers = new Headers(response.headers);
+  headers.set("Content-Security-Policy", "base-uri 'self'; default-src 'none'; frame-ancestors 'none'");
+  headers.set("Strict-Transport-Security", "max-age=31536000; includeSubDomains; preload");
+  headers.set("X-Content-Type-Options", "nosniff");
+  headers.set("Referrer-Policy", "strict-origin-when-cross-origin");
+  headers.set("Permissions-Policy", "camera=(), microphone=(self), geolocation=()");
+  if (env.SHIPSITE_ENVIRONMENT === "preview") headers.set("X-Robots-Tag", "noindex, nofollow");
+  if (env.CF_VERSION_METADATA?.id) headers.set("X-Shipsite-Worker-Version", env.CF_VERSION_METADATA.id);
+  return new Response(response.body, { status: response.status, statusText: response.statusText, headers });
+}
+
+// The site's own API surface. The dispatch lives here, in the Worker entry
+// (the platform's backend floor reads this file, so the Worker itself claims
+// every /api route it serves); the handlers live in backend/routes.mjs, and
+// the read-only kit (sign-in, owner relay, checkout guard) mounts before them.
+// An unmatched /api path answers a JSON 404, never a page.
+async function handleSiteApi(request, env, ctx) {
+  const { pathname } = new URL(request.url);
+  if (!pathname.startsWith("/api/")) return null;
+  try {
+    const auth = await handleShipsiteAuth(request, env);
+    if (auth) return auth;
+  } catch { /* fall through: a kit failure never takes the API down. */ }
+  try {
+    const relay = await handleShipsiteRelay(request, env);
+    if (relay) return relay;
+  } catch { /* fall through */ }
+  const blocked = guardCheckout(request); // crawler / prefetch guard (checkout kit)
+  if (blocked) return blocked;
+  switch (pathname.replace(/\/+$/, "") || pathname) {
+    case "/api/pay/plan":
+      return handlePayPlan(request, env);
+    case "/api/pay/status":
+      return handlePayStatus(request, env);
+    case "/api/pay/checkout":
+      return handlePayCheckout(request, env);
+    case "/api/pay/return":
+      return handlePayReturn(request, env);
+    case "/api/pay/webhook":
+      return handlePayWebhook(request, env);
+    case "/api/pay/portal":
+      return handlePayPortal(request, env);
+    case "/api/rewrite":
+      return handleRewrite(request, env, ctx);
+    case "/api/_site/contact":
+      return handleContact(request, env);
+    case "/api/_site/events":
+      return handleEvents(request, env);
+    default:
+      return apiNotFound();
+  }
+}
+
 export default {
   async fetch(request, env, ctx) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
+    const api = await handleSiteApi(request, env, ctx);
+    if (api) return apiResponse(api, request, env);
     const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);

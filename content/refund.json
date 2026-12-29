@@ -13,7 +13,7 @@
     {
       "id": "requesting-a-refund",
       "title": "Requesting a refund",
-      "body": "Refund requests go through the [contact form](/contact/). Include the email you paid with, the charge amount, the date, and what went wrong: a double charge, a rewrite the tool never delivered, or a plan bought by mistake. Requests are checked against Stripe's payment record before a refund is issued."
+      "body": "Refund requests go through the [contact form](/contact/). Include the email you paid with, the charge amount, the date, and what went wrong: a double charge, a rewrite the tool never delivered, or a plan bought by mistake. Requests are checked against Waffo's payment record before a refund is issued."
     },
     {
       "id": "first-month",
