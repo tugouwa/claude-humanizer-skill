@@ -71,7 +71,6 @@ function fmt(template: string, vars: Record<string, string>): string {
 
 export default function PricingPage({ content }: { content: PricingContent }) {
   const strings: UiStrings = uiStringsFor("en");
-  const checkoutCtas = content.ctas.filter((c) => c.action === "checkout");
   const freeCta = content.ctas.find((c) => c.action !== "checkout") ?? null;
   const cards = content.sections
     .find((s) => s.id === "plans")
@@ -181,11 +180,6 @@ export default function PricingPage({ content }: { content: PricingContent }) {
           <h1>{content.h1}</h1>
           <p className="ss-lede"><MdInline text={content.heroText} /></p>
           <div className="ss-hero-ctas">
-            {checkoutCtas.map((c) => (
-              <a key={c.label} className="ss-secondary" href={c.href} aria-disabled="true">
-                {c.label}
-              </a>
-            ))}
             <p className="ss-plan-note">{strings.plans.closed}</p>
           </div>
         </div>
