@@ -72,15 +72,15 @@ export function PatternChecker({ strings, patternMeta, pricingHref }: Props) {
   const state = busy ? "working" : error ? "error" : report ? "success" : "empty";
   const stale = report != null && checkedDraft !== draft.trim();
 
-  function runCheck() {
+  function runCheck(textArg?: string) {
     if (busy) return;
-    const text = draft.trim();
+    const text = (textArg ?? draft).trim();
     if (!text) {
       setError(strings.tool.emptyError);
       setReport(null);
       return;
     }
-    if (words < MIN_WORDS) {
+    if (text.split(/\s+/).filter(Boolean).length < MIN_WORDS) {
       setError(strings.tool.tooShortError);
       return;
     }
@@ -105,6 +105,8 @@ export function PatternChecker({ strings, patternMeta, pricingHref }: Props) {
     timers.current = [step(120, 30), step(320, 62), step(520, 86), window.setTimeout(compute, 660)];
   }
 
+  // Loading the sample fills the field AND runs the check, so the visitor sees
+  // a working result, not just a filled box; "Undo" restores their own draft.
   function loadSample() {
     if (busy) return;
     if (draft.trim()) savedDraft.current = draft;
@@ -112,6 +114,7 @@ export function PatternChecker({ strings, patternMeta, pricingHref }: Props) {
     setIsSample(true);
     setReport(null);
     setError(null);
+    runCheck(SAMPLE_TEXT);
   }
 
   function undoSample() {
@@ -154,13 +157,25 @@ export function PatternChecker({ strings, patternMeta, pricingHref }: Props) {
       data-error={error ? (draft.trim() ? "too_short" : "empty_draft") : undefined}
     >
       <div className="ss-tool-part">
-        <label className="ss-field-label" htmlFor="draft">
-          {strings.tool.draftLabel}
-        </label>
+        <div className="ss-label-row">
+          <label className="ss-field-label" htmlFor="draft">
+            {strings.tool.draftLabel}
+          </label>
+          {isSample ? (
+            <button type="button" className="ss-link" onClick={undoSample}>
+              {strings.tool.undoSample}
+            </button>
+          ) : (
+            <button type="button" className="ss-link" onClick={loadSample} data-shipsite-sample>
+              {strings.tool.loadSample}
+            </button>
+          )}
+        </div>
         <textarea
           id="draft"
           className="ss-input"
           ref={taRef}
+          data-tool-input="draft"
           value={draft}
           onChange={(e) => setDraft(e.target.value)}
           placeholder={strings.tool.placeholder}
@@ -172,15 +187,6 @@ export function PatternChecker({ strings, patternMeta, pricingHref }: Props) {
 
       <div className="ss-tool-row">
         <span className="ss-count">{fmt(strings.tool.wordCount, { n: words })}</span>
-        {isSample ? (
-          <button type="button" className="ss-link" onClick={undoSample}>
-            {strings.tool.undoSample}
-          </button>
-        ) : (
-          <button type="button" className="ss-link" onClick={loadSample} data-shipsite-sample>
-            {strings.tool.loadSample}
-          </button>
-        )}
         <div className="ss-actions-row">
           <button
             type="button"
@@ -221,6 +227,7 @@ export function PatternChecker({ strings, patternMeta, pricingHref }: Props) {
         <textarea
           id="voice"
           className="ss-input"
+          data-tool-input="voice_match"
           value={voice}
           onChange={(e) => setVoice(e.target.value)}
           placeholder={strings.tool.voicePlaceholder}

@@ -38,6 +38,7 @@ img{max-width:100%}
 .ss-section h2{font-size:clamp(22px,2.6vw,30px);margin:0 0 16px}
 .ss-section h3{font-size:17px;margin:0 0 6px}
 .ss-lede{color:var(--muted);max-width:760px}
+.ss-label-row{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .ss-cols{display:grid;grid-template-columns:7fr 5fr;gap:40px;align-items:start}
 .ss-media{margin:0}
 .ss-media img{width:100%;height:auto;border-radius:var(--radius);display:block;filter:saturate(.9)}

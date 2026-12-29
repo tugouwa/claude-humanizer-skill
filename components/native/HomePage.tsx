@@ -15,6 +15,7 @@ type Section = {
   body?: string;
   items?: Item[];
   steps?: Step[];
+  facts?: string[];
   table?: { caption?: string; columns?: string[]; rows: TableRow[]; lastCheckedAt?: string };
 };
 type FaqEntry = { question: string; answer: string };
@@ -188,6 +189,15 @@ function renderSection(s: Section, strings: ReturnType<typeof uiStringsFor>) {
         <section key={s.id} id={s.id} className={cls}>
           <h2>{s.title}</h2>
           <Md text={s.body} />
+          {s.facts?.length ? (
+            <ul className="ss-points">
+              {s.facts.map((f) => (
+                <li key={f.slice(0, 40)}>
+                  <MdInline text={f} />
+                </li>
+              ))}
+            </ul>
+          ) : null}
           {s.items?.length ? (
             <div className="ss-cols">
               {s.items.map((i) => (

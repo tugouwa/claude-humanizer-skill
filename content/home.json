@@ -242,7 +242,12 @@
     {
       "id": "what-is-a-skill",
       "title": "Why it's called a skill",
-      "body": "In Claude's ecosystem, agent skills are folders of instructions that Claude loads when a task calls for them, and each one is defined by a SKILL.md file. A humanizer skill is one that teaches Claude to spot and rewrite its own habits. The idea caught on fast: a r/ClaudeAI post about one drew 64 upvotes and 94 comments ([the post](https://www.reddit.com/r/ClaudeAI/comments/1s3i8nc/the_humanizer_skill_makes_claude_write_like_a_human/)). The best-known open-source version, blader/humanizer, is free under an MIT license and ships as a [GitHub repository](https://github.com/blader/humanizer) you install into Claude Code before your first use (as of 29 Dec 2026). Skills also travel through the Claude plugin marketplace, and some platforms accept a custom skill upload so teams can share their own.",
+      "body": "In Claude's ecosystem, agent skills are folders of instructions that Claude loads when a task calls for them, and each one is defined by a SKILL.md file. A humanizer skill is one that teaches Claude to spot and rewrite its own habits. The idea caught on fast:",
+      "facts": [
+        "A r/ClaudeAI post about one drew 64 upvotes and 94 comments ([the post](https://www.reddit.com/r/ClaudeAI/comments/1s3i8nc/the_humanizer_skill_makes_claude_write_like_a_human/)).",
+        "The best-known open-source version, blader/humanizer, is free under an MIT license and ships as a [GitHub repository](https://github.com/blader/humanizer) you install into Claude Code before your first use (as of 29 Dec 2026).",
+        "Skills also travel through the Claude plugin marketplace, and some platforms accept a custom skill upload so teams can share their own."
+      ],
       "items": [
         {
           "title": "The install route",
