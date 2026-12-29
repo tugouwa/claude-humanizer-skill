@@ -69,7 +69,7 @@ export function PatternChecker({ strings, patternMeta, pricingHref }: Props) {
     [draft],
   );
   const ready = words >= MIN_WORDS;
-  const state = busy ? "working" : report ? "ready" : "empty";
+  const state = busy ? "working" : report ? "result" : "empty";
   const stale = report != null && checkedDraft !== draft.trim();
 
   function runCheck() {
@@ -185,6 +185,7 @@ export function PatternChecker({ strings, patternMeta, pricingHref }: Props) {
           <button
             type="button"
             className="ss-primary"
+            data-jtbd-action="check"
             aria-disabled={!ready || busy}
             onClick={() => {
               if (busy) return;
@@ -246,7 +247,8 @@ export function PatternChecker({ strings, patternMeta, pricingHref }: Props) {
         <div
           className="ss-result"
           ref={resultRef}
-          data-state="ready"
+          data-tool-output=""
+          data-state="result"
           data-shipsite-sample={isSample ? "" : undefined}
         >
           <h3 className="ss-result-title">{strings.tool.resultTitle}</h3>

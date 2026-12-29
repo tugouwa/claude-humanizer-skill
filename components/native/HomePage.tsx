@@ -7,7 +7,7 @@ import { PatternChecker } from "./PatternChecker";
 import { Md, MdInline } from "./md";
 
 type Step = { title: string; body: string };
-type Item = { title: string; body: string };
+type Item = { title: string; body: string; steps?: string[] };
 type TableRow = { cells: string[]; recordKey?: string };
 type Section = {
   id: string;
@@ -188,7 +188,25 @@ function renderSection(s: Section, strings: ReturnType<typeof uiStringsFor>) {
         <section key={s.id} id={s.id} className={cls}>
           <h2>{s.title}</h2>
           <Md text={s.body} />
-          {s.items?.length ? <SectionItems items={s.items} /> : null}
+          {s.items?.length ? (
+            <div className="ss-cols">
+              {s.items.map((i) => (
+                <figure className="ss-media" key={i.title}>
+                  {i.steps?.length ? (
+                    <ol className="steps">
+                      {i.steps.map((st) => (
+                        <li key={st}>{st}</li>
+                      ))}
+                    </ol>
+                  ) : null}
+                  <figcaption>
+                    <h3>{i.title}</h3>
+                    <Md text={i.body} />
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
+          ) : null}
         </section>
       );
     case "limitations":

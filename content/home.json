@@ -246,11 +246,22 @@
       "items": [
         {
           "title": "The install route",
-          "body": "You create the skill folder, drop in the SKILL.md, restart your Claude session, and hope the instructions stick. It works, and it is free, but every step sits between you and the draft you needed fixed ten minutes ago."
+          "body": "You create the skill folder, drop in the SKILL.md, restart your Claude session, and hope the instructions stick. It works, and it is free, but every step sits between you and the draft you needed fixed ten minutes ago.",
+          "steps": [
+            "Create the skill folder",
+            "Drop in the SKILL.md",
+            "Restart your Claude session",
+            "Hope the instructions stick"
+          ]
         },
         {
           "title": "This site's route",
-          "body": "The same checking job, already built and tuned: open the page, paste the draft, get the flags. Nothing to install, nothing to maintain, and the pattern list updates on our side without you ever touching a file."
+          "body": "The same checking job, already built and tuned: open the page, paste the draft, get the flags. Nothing to install, nothing to maintain, and the pattern list updates on our side without you ever touching a file.",
+          "steps": [
+            "Open the page",
+            "Paste the draft",
+            "Get the flags"
+          ]
         }
       ]
     },
