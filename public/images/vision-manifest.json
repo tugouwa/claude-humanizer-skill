@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-29T17:38:29.618Z",
+  "assets": {
+    "/images/marked-up-draft.png": {
+      "path": "/images/marked-up-draft.png",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [
+        "#59483c",
+        "#241713",
+        "#cac8c6",
+        "#473429",
+        "#675446"
+      ],
+      "contentDescription": "Over-shoulder view of a person marking up a printed typed manuscript with a red pen at a wooden desk, with a vintage typewriter in the background.",
+      "subjectTags": [
+        "writing",
+        "editing",
+        "typewriter",
+        "desk",
+        "manuscript",
+        "red-pen"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 88,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-29T17:38:29.618Z",
+      "sourceEtag": "53d00eadb0eec53c22d578310e636ad1"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-29T17:38:29.618Z"
+  }
+}

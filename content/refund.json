@@ -1,0 +1,52 @@
+{
+  "title": "Refunds and Cancellations — Claude Humanizer Skill",
+  "description": "How to cancel a Claude Humanizer Skill plan and how refund requests are handled: cancel anytime, keep access to the end of the paid period.",
+  "h1": "Refunds and Cancellations",
+  "heroText": "You can cancel a plan at any time, and refund requests are read by the owner. This page says what each means in practice. Last updated 2026-12-29.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "cancelling",
+      "title": "Cancelling a plan",
+      "body": "Cancel from your account at any time. Cancellation stops the next charge and your plan stays active until the end of the period you paid for, including the quota it carries. Unused cloud rewrites from a cancelled period are not paid out."
+    },
+    {
+      "id": "requesting-a-refund",
+      "title": "Requesting a refund",
+      "body": "Refund requests go through the [contact form](/contact/). Include the email you paid with, the charge amount, the date, and what went wrong: a double charge, a rewrite the tool never delivered, or a plan bought by mistake. Requests are checked against Stripe's payment record before a refund is issued."
+    },
+    {
+      "id": "first-month",
+      "title": "The $1 first month",
+      "body": "The first month at $1 is a real charge like any other, shown before checkout with the regular $9.90/mo price it steps up to beside it. If you cancel before the first month ends, nothing further is charged."
+    },
+    {
+      "id": "chargebacks",
+      "title": "Chargebacks",
+      "body": "Please write to us before opening a dispute with your card issuer: most cases are settled faster that way. A chargeback filed without a prior request is reviewed against the same record as any refund request."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Will cancelling delete my account?",
+      "answer": "No. Cancelling ends the subscription at the close of the paid period. Your account and what the site keeps about it are handled as the [privacy policy](/privacy/) describes, and deletion is a separate request."
+    },
+    {
+      "question": "I was charged after cancelling. What now?",
+      "answer": "Write through the contact form with the charge amount and date. A charge after a confirmed cancellation is refunded."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Refunds and Cancellations",
+    "author": {
+      "@type": "Organization",
+      "name": "Claude Humanizer Skill"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Claude Humanizer Skill"
+    }
+  }
+}

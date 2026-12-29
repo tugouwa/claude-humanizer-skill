@@ -1,0 +1,51 @@
+{
+  "title": "Cookie Policy — Claude Humanizer Skill",
+  "description": "The cookies Claude Humanizer Skill sets: what keeps the site working, what Stripe sets during payment, and how to control them in your browser.",
+  "h1": "Cookie Policy",
+  "heroText": "This page lists every kind of cookie the site can set and why. Last updated 2026-12-29.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "cookies-we-set",
+      "title": "Cookies this site sets",
+      "body": "Only what the site needs to work.",
+      "items": [
+        {
+          "title": "Keeping the site working",
+          "body": "A short-lived session cookie keeps the tool and your sign-in state working between page loads. It holds no profile of you."
+        },
+        {
+          "title": "After you buy a plan",
+          "body": "An authentication cookie keeps you signed in to your paid plan so the monthly quota follows you across visits."
+        },
+        {
+          "title": "During payment",
+          "body": "Stripe sets its own cookies on the checkout page to process the payment and detect fraud. [Stripe's own policy](https://stripe.com/legal/cookies-policy) governs those."
+        }
+      ]
+    },
+    {
+      "id": "no-ad-cookies",
+      "title": "No advertising cookies",
+      "body": "This site runs no advertising trackers, no cross-site remarketing and no analytics profile of your browsing. What leaves your device is described on [the privacy policy](/privacy/)."
+    },
+    {
+      "id": "controlling",
+      "title": "Controlling cookies",
+      "body": "Your browser's settings block or delete cookies; blocking the ones above may break sign-in and checkout. Questions go through the contact form."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Cookie Policy",
+    "author": {
+      "@type": "Organization",
+      "name": "Claude Humanizer Skill"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Claude Humanizer Skill"
+    }
+  }
+}

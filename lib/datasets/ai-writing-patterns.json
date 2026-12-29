@@ -1,0 +1,373 @@
+{
+ "collection": "ai-writing-patterns",
+ "observedAt": "2026-12-29T17:38:38.155Z",
+ "recordCount": 45,
+ "records": [
+  {
+   "name": "Undue Emphasis on Significance, Legacy, and Broader Trends",
+   "fields": {
+    "watch-list": "stands/serves as, is a testament/reminder, a vital/significant/crucial/pivotal/key role/moment, underscores/highlights its importance/significance, reflects broader, symbolizing its ongoing/enduring/lasting, contributing to the, setting the stage for, marking/shaping the, represents/marks a shift, k",
+    "why-it-reads-ai": "LLM writing puffs up importance by adding statements about how arbitrary aspects represent or contribute to a broader topic",
+    "before-example": "The Statistical Institute of Catalonia was officially established in 1989, marking a pivotal moment in the evolution of regional statistics in Spain. This initiative was part of a broader movement across Spain to decentralize administrative functions and enhance regional governance.",
+    "after-example": "The Statistical Institute of Catalonia was established in 1989 to collect and publish regional statistics independently from Spain's national statistics office.",
+    "category": "content pattern"
+   },
+   "sourceUrl": "https://oneaway.io/skills/humanizer"
+  },
+  {
+   "name": "Undue Emphasis on Notability and Media Coverage",
+   "fields": {
+    "watch-list": "independent coverage, local/regional/national media outlets, written by a leading expert, active social media presence",
+    "why-it-reads-ai": "LLMs hit readers over the head with claims of notability, often listing sources without context",
+    "before-example": "Her views have been cited in The New York Times, BBC, Financial Times, and The Hindu. She maintains an active social media presence with over 500,000 followers.",
+    "after-example": "In a 2024 New York Times interview, she argued that AI regulation should focus on outcomes rather than methods.",
+    "category": "content pattern"
+   },
+   "sourceUrl": "https://oneaway.io/skills/humanizer"
+  },
+  {
+   "name": "Superficial Analyses with -ing Endings",
+   "fields": {
+    "watch-list": "highlighting/underscoring/emphasizing..., ensuring..., reflecting/symbolizing..., contributing to..., cultivating/fostering..., encompassing..., showcasing...",
+    "why-it-reads-ai": "AI chatbots tack present participle (-ing) phrases onto sentences to add fake depth",
+    "before-example": "The temple's color palette of blue, green, and gold resonates with the region's natural beauty, symbolizing Texas bluebonnets, the Gulf of Mexico, and the diverse Texan landscapes, reflecting the community's deep connection to the land.",
+    "after-example": "The temple uses blue, green, and gold colors. The architect said these were chosen to reference local bluebonnets and the Gulf coast.",
+    "category": "content pattern"
+   },
+   "sourceUrl": "https://oneaway.io/skills/humanizer"
+  },
+  {
+   "name": "Promotional and Advertisement-like Language",
+   "fields": {
+    "watch-list": "boasts a, vibrant, rich (figurative), profound, enhancing its, showcasing, exemplifies, commitment to, natural beauty, nestled, in the heart of, groundbreaking (figurative), renowned, breathtaking, must-visit, stunning",
+    "why-it-reads-ai": "LLMs have serious problems keeping a neutral tone, especially for cultural heritage topics",
+    "before-example": "Nestled within the breathtaking region of Gonder in Ethiopia, Alamata Raya Kobo stands as a vibrant town with a rich cultural heritage and stunning natural beauty.",
+    "after-example": "Alamata Raya Kobo is a town in the Gonder region of Ethiopia, known for it",
+    "category": "content pattern"
+   },
+   "sourceUrl": "https://oneaway.io/skills/humanizer"
+  },
+  {
+   "name": "Not X but Y",
+   "fields": {
+    "example": "\"It's not just a feature, it's a shift.\"",
+    "why-it-reads-ai": "The negative half names something nobody claimed",
+    "strength": "one of the five strongest tells; rewrites on a single sighting",
+    "group": "Staging",
+    "cross-language": "appears in every language and should be handled the same way",
+    "alternative-name": "negative parallelism"
+   },
+   "sourceUrl": "https://humanizerskill.com/pricing"
+  },
+  {
+   "name": "One-line closers",
+   "fields": {
+    "example": "\"Let that sink in.\"",
+    "why-it-reads-ai": "A short paragraph that repeats the one before it",
+    "strength": "one of the five strongest tells; rewrites on a single sighting",
+    "group": "Staging"
+   },
+   "sourceUrl": "https://humanizerskill.com/pricing"
+  },
+  {
+   "name": "Sayings that sound deep",
+   "fields": {
+    "example": "\"At its core, what really matters is...\"",
+    "why-it-reads-ai": "An ordinary point dressed as a hidden truth",
+    "strength": "one of the five strongest tells; rewrites on a single sighting",
+    "group": "Staging"
+   },
+   "sourceUrl": "https://humanizerskill.com/pricing"
+  },
+  {
+   "name": "A staged run-up",
+   "fields": {
+    "example": "\"Here's the thing.\" \"Honestly?\"",
+    "why-it-reads-ai": "The writer announces the point instead of making it",
+    "strength": "one of the five strongest tells; rewrites on a single sighting",
+    "group": "Staging"
+   },
+   "sourceUrl": "https://humanizerskill.com/pricing"
+  },
+  {
+   "name": "Arguing with no one",
+   "fields": {
+    "example": "\"I'm not saying X, but...\"",
+    "why-it-reads-ai": "A defense against an objection that appears nowhere else",
+    "strength": "one of the five strongest tells; rewrites on a single sighting",
+    "group": "Staging"
+   },
+   "sourceUrl": "https://humanizerskill.com/pricing"
+  },
+  {
+   "name": ".agents/ plugins",
+   "fields": {
+    "name": ".agents/ plugins"
+   },
+   "sourceUrl": "https://github.com/blader/humanizer"
+  },
+  {
+   "name": ".claude-plugin",
+   "fields": {
+    "name": ".claude-plugin"
+   },
+   "sourceUrl": "https://github.com/blader/humanizer"
+  },
+  {
+   "name": ".codex-plugin",
+   "fields": {
+    "name": ".codex-plugin"
+   },
+   "sourceUrl": "https://github.com/blader/humanizer"
+  },
+  {
+   "name": ".cursor-plugin",
+   "fields": {
+    "name": ".cursor-plugin"
+   },
+   "sourceUrl": "https://github.com/blader/humanizer"
+  },
+  {
+   "name": ".github",
+   "fields": {
+    "name": ".github"
+   },
+   "sourceUrl": "https://github.com/blader/humanizer"
+  },
+  {
+   "name": "agents",
+   "fields": {
+    "name": "agents"
+   },
+   "sourceUrl": "https://github.com/blader/humanizer"
+  },
+  {
+   "name": "assets",
+   "fields": {
+    "name": "assets"
+   },
+   "sourceUrl": "https://github.com/blader/humanizer"
+  },
+  {
+   "name": "skills/ humanizer",
+   "fields": {
+    "name": "skills/ humanizer"
+   },
+   "sourceUrl": "https://github.com/blader/humanizer"
+  },
+  {
+   "name": "tests",
+   "fields": {
+    "name": "tests"
+   },
+   "sourceUrl": "https://github.com/blader/humanizer"
+  },
+  {
+   "name": ".gitattributes",
+   "fields": {
+    "name": ".gitattributes"
+   },
+   "sourceUrl": "https://github.com/blader/humanizer"
+  },
+  {
+   "name": "AGENTS.md",
+   "fields": {
+    "name": "AGENTS.md",
+    "tyyppi": "Cross",
+    "tiedosto": "dist/agents/AGENTS.md"
+   },
+   "sourceUrl": "https://github.com/blader/humanizer"
+  },
+  {
+   "name": "CHANGELOG.md",
+   "fields": {
+    "name": "CHANGELOG.md"
+   },
+   "sourceUrl": "https://github.com/blader/humanizer"
+  },
+  {
+   "name": "LICENSE",
+   "fields": {
+    "name": "LICENSE"
+   },
+   "sourceUrl": "https://github.com/blader/humanizer"
+  },
+  {
+   "name": "README.md",
+   "fields": {
+    "name": "README.md"
+   },
+   "sourceUrl": "https://github.com/blader/humanizer"
+  },
+  {
+   "name": "SKILL.md",
+   "fields": {
+    "name": "SKILL.md"
+   },
+   "sourceUrl": "https://github.com/blader/humanizer"
+  },
+  {
+   "name": "package.json",
+   "fields": {
+    "name": "package.json"
+   },
+   "sourceUrl": "https://github.com/blader/humanizer"
+  },
+  {
+   "name": "F. Writing for the wrong reader",
+   "fields": {
+    "pattern": "Re-explaining what the reader knows",
+    "before": "As you know, we need 99% of requests under 400 ms before launch. Across 41,228 requests, 99.4% finished under 400 ms, so we can ship today.",
+    "after": "We can ship today: 99.4% of 41,228 requests finished under 400 ms, beating our 99% target."
+   },
+   "sourceUrl": "https://github.com/blader/humanizer"
+  },
+  {
+   "name": "dist",
+   "fields": {
+    "name": "dist"
+   },
+   "sourceUrl": "https://github.com/Hakku/finnish-humanizer"
+  },
+  {
+   "name": "finnish-humanizer",
+   "fields": {
+    "name": "finnish-humanizer"
+   },
+   "sourceUrl": "https://github.com/Hakku/finnish-humanizer"
+  },
+  {
+   "name": ".gitignore",
+   "fields": {
+    "name": ".gitignore"
+   },
+   "sourceUrl": "https://github.com/Hakku/finnish-humanizer"
+  },
+  {
+   "name": "DEVELOPMENT.md",
+   "fields": {
+    "name": "DEVELOPMENT.md"
+   },
+   "sourceUrl": "https://github.com/Hakku/finnish-humanizer"
+  },
+  {
+   "name": "build.py",
+   "fields": {
+    "name": "build.py"
+   },
+   "sourceUrl": "https://github.com/Hakku/finnish-humanizer"
+  },
+  {
+   "name": "Claude Code",
+   "fields": {
+    "tyyppi": "Editori",
+    "tiedosto": "finnish-humanizer/SKILL.md"
+   },
+   "sourceUrl": "https://github.com/Hakku/finnish-humanizer"
+  },
+  {
+   "name": "Cursor",
+   "fields": {
+    "tyyppi": "Editori",
+    "tiedosto": "dist/cursor/finnish-humanizer.mdc"
+   },
+   "sourceUrl": "https://github.com/Hakku/finnish-humanizer"
+  },
+  {
+   "name": "GitHub Copilot",
+   "fields": {
+    "tyyppi": "Editori",
+    "tiedosto": "dist/copilot/finnish-humanizer.instructions.md"
+   },
+   "sourceUrl": "https://github.com/Hakku/finnish-humanizer"
+  },
+  {
+   "name": "Windsurf",
+   "fields": {
+    "tyyppi": "Editori",
+    "tiedosto": "dist/windsurf/finnish-humanizer.md"
+   },
+   "sourceUrl": "https://github.com/Hakku/finnish-humanizer"
+  },
+  {
+   "name": "Cline",
+   "fields": {
+    "tyyppi": "Editori",
+    "tiedosto": "dist/cline/finnish-humanizer.md"
+   },
+   "sourceUrl": "https://github.com/Hakku/finnish-humanizer"
+  },
+  {
+   "name": "Continue",
+   "fields": {
+    "tyyppi": "Editori",
+    "tiedosto": "dist/continue/finnish-humanizer.md"
+   },
+   "sourceUrl": "https://github.com/Hakku/finnish-humanizer"
+  },
+  {
+   "name": "JetBrains AI",
+   "fields": {
+    "tyyppi": "Editori",
+    "tiedosto": "dist/jetbrains/finnish-humanizer.md"
+   },
+   "sourceUrl": "https://github.com/Hakku/finnish-humanizer"
+  },
+  {
+   "name": "Aider",
+   "fields": {
+    "tyyppi": "Editori",
+    "tiedosto": "dist/generic/finnish-humanizer.md"
+   },
+   "sourceUrl": "https://github.com/Hakku/finnish-humanizer"
+  },
+  {
+   "name": "Bolt.new",
+   "fields": {
+    "tyyppi": "Editori",
+    "tiedosto": "dist/generic/finnish-humanizer.md"
+   },
+   "sourceUrl": "https://github.com/Hakku/finnish-humanizer"
+  },
+  {
+   "name": "Amazon Q",
+   "fields": {
+    "tyyppi": "Editori",
+    "tiedosto": "dist/generic/finnish-humanizer.md"
+   },
+   "sourceUrl": "https://github.com/Hakku/finnish-humanizer"
+  },
+  {
+   "name": "Claude.ai",
+   "fields": {
+    "tyyppi": "Chat",
+    "tiedosto": "dist/finnish-humanizer.skill"
+   },
+   "sourceUrl": "https://github.com/Hakku/finnish-humanizer"
+  },
+  {
+   "name": "ChatGPT",
+   "fields": {
+    "tyyppi": "Chat",
+    "tiedosto": "dist/chatgpt/instructions.md"
+   },
+   "sourceUrl": "https://github.com/Hakku/finnish-humanizer"
+  },
+  {
+   "name": "Gemini Gems",
+   "fields": {
+    "tyyppi": "Chat",
+    "tiedosto": "dist/generic/finnish-humanizer.md"
+   },
+   "sourceUrl": "https://github.com/Hakku/finnish-humanizer"
+  },
+  {
+   "name": "Perplexity Spaces",
+   "fields": {
+    "tyyppi": "Chat",
+    "tiedosto": "dist/generic/finnish-humanizer.md"
+   },
+   "sourceUrl": "https://github.com/Hakku/finnish-humanizer"
+  }
+ ]
+}

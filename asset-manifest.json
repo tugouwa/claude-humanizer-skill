@@ -1,0 +1,22 @@
+{
+  "available": [
+    "/images/marked-up-draft.png",
+    "/images/vision-manifest.json",
+    "/images/entities/pattern-tell-then-show.svg",
+    "/images/entities/pattern-rule-of-three.svg",
+    "/images/entities/pattern-em-dash.svg",
+    "/images/entities/pattern-not-x-but-y.svg",
+    "/images/entities/pattern-closing-summary.svg",
+    "/images/entities/pattern-uniform-rhythm.svg",
+    "/images/entities/pattern-inflated-verbs.svg",
+    "/images/entities/pattern-hollow-superlatives.svg",
+    "/images/entities/pattern-question-opener.svg",
+    "/images/entities/pattern-parallel-headers.svg",
+    "/images/entities/humanize-text-in-your-browser.svg",
+    "/images/entities/cloud-rewrites-per-month.svg",
+    "/images/entities/full-passage-rewrite-by-a-stronger-cloud-model.svg",
+    "/images/entities/first-month-for-1-new-customers.svg",
+    "/images/entities/sign-up-required.svg"
+  ],
+  "missing": []
+}

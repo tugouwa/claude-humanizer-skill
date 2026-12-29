@@ -1,0 +1,55 @@
+{
+  "title": "Contact — Claude Humanizer Skill",
+  "description": "Write to Claude Humanizer Skill about a wrong result, a missing feature, a billing question or a privacy request. We read every message from the form on this page.",
+  "h1": "Contact Claude Humanizer Skill",
+  "heroText": "The form below reaches the site's owner directly. Tell us what you need and include the details listed beside it, so the answer can be useful on the first reply.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write about",
+      "body": "Four kinds of messages reach us most. Each one is easier to answer with its details attached.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Paste the text you entered and the rewrite you got, and say what you expected. If the input came from claude.ai or Claude Code, mention that. We rerun the case before replying."
+        },
+        {
+          "title": "A missing feature or a bug",
+          "body": "Say what you tried to do and where it stopped. A screenshot path or the browser you use helps."
+        },
+        {
+          "title": "A billing or plan question",
+          "body": "Include the email you paid with, the charge amount and the date. Questions about plans are also answered on [the pricing page](/pricing/)."
+        },
+        {
+          "title": "A privacy or deletion request",
+          "body": "Say what you want removed and the address it is tied to. [The privacy policy](/privacy/) lists what the site keeps."
+        }
+      ]
+    },
+    {
+      "id": "what-we-cannot-help",
+      "title": "What we cannot help with",
+      "body": "We cannot verify a purchase made outside this site, fix another site's copy of the tool, or advise on defeating one named detector product. The tool rewrites prose and removes the usual signs of ai writing; it is not sold as a detector-specific bypass."
+    },
+    {
+      "id": "response",
+      "title": "How fast we answer",
+      "body": "Every message is read by the owner. Most get a reply within a few business days; billing cases about a charge take longest because they are checked against the payment record."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Contact Claude Humanizer Skill",
+    "author": {
+      "@type": "Organization",
+      "name": "Claude Humanizer Skill"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Claude Humanizer Skill"
+    }
+  }
+}

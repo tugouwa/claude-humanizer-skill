@@ -1,0 +1,396 @@
+{
+  "title": "Claude Humanizer Skill — Humanize AI Text Online, No Install",
+  "description": "Paste your Claude draft and see the AI writing patterns it trips, with fixes you can apply in your browser. Free to check, no sign-up; cloud rewrites from $9.90/mo.",
+  "h1": "Claude Humanizer Skill: Humanize Claude's AI Text in Your Browser",
+  "heroText": "This is the Claude humanizer skill as a web page: paste a draft that came out of Claude and it reads a little too tidy, too rhythmic, too polished. The checker marks the ai writing patterns it trips, line by line, and hands you a fix for each one. It runs in your browser on your own device — no sign-up, nothing uploaded. If you would rather have a stronger cloud model rewrite the whole passage for you, that is what the paid plans sell.",
+  "ctas": [
+    {
+      "label": "Check my draft now",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See the Pro and Studio plans",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "tool",
+      "title": "Check your text now",
+      "body": "Paste the draft and press Check. You get every flagged pattern, a note on why it reads as machine-made, and a rewrite suggestion you can accept, edit or throw away. The free check runs entirely on your device, so the text never leaves your browser and there is no usage cap.",
+      "items": [
+        {
+          "title": "Pattern flags",
+          "body": "Each sentence that trips a known ai writing pattern is highlighted, with the pattern named, so the next draft you write already sounds less like a machine."
+        },
+        {
+          "title": "Line fixes",
+          "body": "A concrete rewrite for every flag, written to keep your meaning and drop the machine rhythm rather than flatten your voice."
+        },
+        {
+          "title": "Whole-passage rewrite",
+          "body": "Hand the passage to the cloud rewrite on a paid plan when you want one pass to do the work of forty small edits."
+        }
+      ]
+    },
+    {
+      "id": "how-it-works",
+      "title": "How it works",
+      "body": "Four steps. The first three cost nothing because they run on your device.",
+      "steps": [
+        {
+          "title": "Paste your draft",
+          "body": "Copy the text straight from Claude or from your editor. There is no file to convert and no account to create; the check starts as soon as the text is in the box."
+        },
+        {
+          "title": "See the patterns flagged",
+          "body": "The checker reads the draft the way an editor would: a lesson announced before the example, a list that always lands on three items, an em dash doing the work of a period, a closing paragraph that summarizes what you just read. Each hit is named, so you start seeing the habits yourself."
+        },
+        {
+          "title": "Apply the fixes",
+          "body": "Take the suggested rewrite, edit it into your own words, or keep your sentence and try a different opening. Every change happens in your browser; nothing is uploaded at any point in the free check."
+        },
+        {
+          "title": "Or hand it to the cloud rewrite",
+          "body": "When you want the whole passage rewritten in one pass, the paid plans run it through a stronger cloud model that restructures paragraphs, not just sentences: Pro is $9.90 a month for 60 cloud rewrites, Studio is $19.90 a month for 200, and new customers get their first month of Pro for $1. Compare the [Pro and Studio plans](/pricing/)."
+        }
+      ]
+    },
+    {
+      "id": "patterns-summary",
+      "title": "The patterns it looks for",
+      "body": "The checker hunts the signs of ai writing that editors and skill authors keep finding in model output. Open-source humanizer skills catalog around 26 of them, and one author on the r/claudeskills community worked from a list of about 500 distinct patterns found by comparing human and AI texts side by side ([the thread](https://www.reddit.com/r/claudeskills/comments/1yqzp32/what_makes_writing_sound_like_ai_or_human/)). The table below is the first tier: the patterns with the highest hit rate in Claude's English output.",
+      "items": [
+        {
+          "title": "How the free list differs from the full one",
+          "body": "The full catalogs run to dozens of patterns. The free check ships the ones with the highest hit rate first, and the list grows as we tune it. Spotted a pattern we don't flag yet? [Tell us what it looked like](/contact/) and it joins the queue for the next update."
+        }
+      ],
+      "table": {
+        "caption": "AI writing patterns the checker flags first",
+        "columns": [
+          "Pattern",
+          "What it looks like",
+          "Typical fix"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Tell-then-show",
+              "A lesson announced before the example appears",
+              "Cut the announcement, keep the example"
+            ],
+            "status": "working",
+            "recordKey": "pattern-tell-then-show",
+            "evidenceRefs": [
+              "ev_058"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://humanizerskill.com/"
+          },
+          {
+            "cells": [
+              "Rule of three",
+              "Every list lands on exactly three items",
+              "Two, four, or none"
+            ],
+            "status": "working",
+            "recordKey": "pattern-rule-of-three",
+            "evidenceRefs": [
+              "ev_058"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://humanizerskill.com/"
+          },
+          {
+            "cells": [
+              "Em-dash chains",
+              "One sentence held together by two dashes and a pivot",
+              "Split it into two sentences"
+            ],
+            "status": "working",
+            "recordKey": "pattern-em-dash",
+            "evidenceRefs": [
+              "ev_058"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://humanizerskill.com/"
+          },
+          {
+            "cells": [
+              "Not X, but Y",
+              "It's not just speed — it's control",
+              "State the point plainly"
+            ],
+            "status": "working",
+            "recordKey": "pattern-not-x-but-y",
+            "evidenceRefs": [
+              "ev_058"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://humanizerskill.com/"
+          },
+          {
+            "cells": [
+              "Neat closing summary",
+              "The last paragraph restates the whole piece",
+              "End on the example or the action"
+            ],
+            "status": "working",
+            "recordKey": "pattern-closing-summary",
+            "evidenceRefs": [
+              "ev_058"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://humanizerskill.com/"
+          },
+          {
+            "cells": [
+              "Uniform sentence rhythm",
+              "Every sentence runs fifteen to twenty-five words",
+              "Mix in a four-word sentence"
+            ],
+            "status": "working",
+            "recordKey": "pattern-uniform-rhythm",
+            "evidenceRefs": [
+              "ev_058"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://humanizerskill.com/"
+          },
+          {
+            "cells": [
+              "Inflated verbs",
+              "Delve, leverage, unlock, harness",
+              "Say look at, use, open"
+            ],
+            "status": "working",
+            "recordKey": "pattern-inflated-verbs",
+            "evidenceRefs": [
+              "ev_058"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://humanizerskill.com/"
+          },
+          {
+            "cells": [
+              "Hollow superlatives",
+              "World-class, seamless, robust, game-changing",
+              "Name the actual quality"
+            ],
+            "status": "working",
+            "recordKey": "pattern-hollow-superlatives",
+            "evidenceRefs": [
+              "ev_058"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://humanizerskill.com/"
+          },
+          {
+            "cells": [
+              "Rhetorical question opener",
+              "Ever wondered why your drafts feel flat?",
+              "Open with the answer instead"
+            ],
+            "status": "working",
+            "recordKey": "pattern-question-opener",
+            "evidenceRefs": [
+              "ev_058"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://humanizerskill.com/"
+          },
+          {
+            "cells": [
+              "Perfectly parallel headers",
+              "Every section header the same shape and length",
+              "Let the headers vary"
+            ],
+            "status": "working",
+            "recordKey": "pattern-parallel-headers",
+            "evidenceRefs": [
+              "ev_058"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://humanizerskill.com/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-29"
+      }
+    },
+    {
+      "id": "example",
+      "title": "Before and after",
+      "body": "One flag at a time is how drafts change. Here is a made-up opening in full Claude register, and what the checker's suggestions do to it.",
+      "items": [
+        {
+          "title": "Before",
+          "body": "\"In today's fast-paced world of content marketing, it's important to note that consistency isn't just helpful — it's essential. Let's dive into three key strategies that will unlock better results.\""
+        },
+        {
+          "title": "After",
+          "body": "\"Consistency is the one part of content marketing you can actually control. Here are two habits that keep our schedule honest.\""
+        },
+        {
+          "title": "What changed",
+          "body": "The announced lesson is gone, the em-dash pivot is gone, the list stops performing a rule of three, and the inflated verbs come back down to earth. Same meaning, ordinary choices, a human cadence."
+        }
+      ]
+    },
+    {
+      "id": "what-is-a-skill",
+      "title": "Why it's called a skill",
+      "body": "In Claude's ecosystem, agent skills are folders of instructions that Claude loads when a task calls for them, and each one is defined by a SKILL.md file. A humanizer skill is one that teaches Claude to spot and rewrite its own habits. The idea caught on fast: a r/ClaudeAI post about one drew 64 upvotes and 94 comments ([the post](https://www.reddit.com/r/ClaudeAI/comments/1s3i8nc/the_humanizer_skill_makes_claude_write_like_a_human/)). The best-known open-source version, blader/humanizer, is free under an MIT license and ships as a [GitHub repository](https://github.com/blader/humanizer) you install into Claude Code before your first use (as of 29 Dec 2026). Skills also travel through the Claude plugin marketplace, and some platforms accept a custom skill upload so teams can share their own.",
+      "items": [
+        {
+          "title": "The install route",
+          "body": "You create the skill folder, drop in the SKILL.md, restart your Claude session, and hope the instructions stick. It works, and it is free, but every step sits between you and the draft you needed fixed ten minutes ago."
+        },
+        {
+          "title": "This site's route",
+          "body": "The same checking job, already built and tuned: open the page, paste the draft, get the flags. Nothing to install, nothing to maintain, and the pattern list updates on our side without you ever touching a file."
+        }
+      ]
+    },
+    {
+      "id": "limitations",
+      "title": "What it will not do",
+      "body": "Said plainly, because these are the honest edges of the tool.",
+      "items": [
+        {
+          "title": "No detector promises",
+          "body": "We promise nothing about any ai detector. Detectors disagree with each other and no honest tool can promise a score. The aim here is text that reads like a person wrote it; what any detector says afterwards is your call to weigh."
+        },
+        {
+          "title": "Heuristics, not grammar laws",
+          "body": "A flag means the draft leans on a habit, not that the sentence is wrong. A human writer can legitimately use an em dash or three-item list; you decide which flags fit your piece."
+        },
+        {
+          "title": "English first",
+          "body": "The pattern list is built from Claude's English output, so checks in other languages are far less complete. We would rather say that than sell a check that does not hold."
+        },
+        {
+          "title": "The cloud rewrite leaves your device",
+          "body": "The free check never sends your text anywhere. The paid cloud rewrite is different by design: your text goes to the site's server for processing and is not kept after the request is done."
+        }
+      ]
+    },
+    {
+      "id": "start",
+      "title": "Start with your own draft",
+      "body": "The checker is at the top of this page: paste a paragraph from your last Claude draft and see what it flags."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does it work on text written by other AI tools?",
+      "answer": "The pattern list was tuned on Claude's output, which is where the site's name comes from. It catches a good share of what ChatGPT and other models produce too, because the habits overlap, but we tune against Claude drafts and say so rather than claim general coverage."
+    },
+    {
+      "question": "Can I use the rewritten text commercially?",
+      "answer": "Yes. You keep the rights to what you paste in and what you get back. The terms of service set the ground rules: submit only text you own or are licensed to use, and the usual consequences apply if you don't. [Read the terms](/terms/)."
+    },
+    {
+      "question": "What if a fix makes my meaning worse?",
+      "answer": "Edit it or ignore it. Every suggestion is a starting point, not a verdict. If a flag reads as a false positive for your genre or format, say so through the contact page — reader reports are how the list gets tuned."
+    },
+    {
+      "question": "How current is the pattern list?",
+      "answer": "We review it on a regular cadence and date every update. When a new Claude release shifts how the model writes, the list moves with it. If you want the reasoning behind a flag, the contact page is the place to ask."
+    },
+    {
+      "question": "Do you keep my text or my data?",
+      "answer": "The free check runs on your device, so there is nothing to keep. A paid cloud rewrite sends your text to the server for the request and does not retain it afterwards. The full detail, including account data when you buy a plan, is in the [privacy policy](/privacy/), and if you ever want something deleted, the contact page handles that too."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://site.example/#website",
+        "name": "Claude Humanizer Skill",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://site.example/#app",
+        "name": "Claude Humanizer Skill",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web",
+        "description": "Free browser checker that flags AI writing patterns in Claude drafts and suggests human rewrites, with an optional paid cloud rewrite.",
+        "url": "https://site.example/",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro",
+            "price": "9.90",
+            "priceCurrency": "USD",
+            "description": "60 cloud rewrites a month, billed monthly"
+          },
+          {
+            "@type": "Offer",
+            "name": "Studio",
+            "price": "19.90",
+            "priceCurrency": "USD",
+            "description": "200 cloud rewrites a month, billed monthly"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://site.example/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does it work on text written by other AI tools?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The pattern list was tuned on Claude's output, which is where the site's name comes from. It catches a good share of what ChatGPT and other models produce too, because the habits overlap, but we tune against Claude drafts and say so rather than claim general coverage."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use the rewritten text commercially?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. You keep the rights to what you paste in and what you get back. The terms of service set the ground rules: submit only text you own or are licensed to use."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if a fix makes my meaning worse?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Edit it or ignore it. Every suggestion is a starting point, not a verdict. If a flag reads as a false positive for your genre or format, say so through the contact page."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How current is the pattern list?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We review it on a regular cadence and date every update. When a new Claude release shifts how the model writes, the list moves with it. If you want the reasoning behind a flag, the contact page is the place to ask."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you keep my text or my data?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The free check runs on your device, so there is nothing to keep. A paid cloud rewrite sends your text to the server for the request and does not retain it afterwards. The full detail is in the privacy policy."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

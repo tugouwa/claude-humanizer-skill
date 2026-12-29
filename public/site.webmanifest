@@ -1,0 +1,16 @@
+{
+  "name": "Claude Humanizer Skill",
+  "short_name": "Claude Humanizer Skill",
+  "description": "Paste your Claude draft and instantly see the AI writing patterns it trips, with line-by-line rewrite suggestions. Free, runs in your browser, no sign-up.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#eef1ec",
+  "theme_color": "#eef1ec",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

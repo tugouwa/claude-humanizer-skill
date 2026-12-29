@@ -1,0 +1,1032 @@
+{
+  "title": "Claude Humanizer Skill — check and humanize AI text, no install",
+  "description": "Paste your Claude draft and instantly see the AI writing patterns it trips, with line-by-line rewrite suggestions. Free, runs in your browser, no sign-up.",
+  "brandName": "Claude Humanizer Skill",
+  "domain": "claude-humanizer-skill.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Claude Humanizer Skill — Humanize AI Text Online, No Install",
+    "description": "Paste your Claude draft and see the AI writing patterns it trips, with fixes you can apply in your browser. Free to check, no sign-up; cloud rewrites from $9.90/mo.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "Humanize Text",
+    "role": "tool",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "703508b5d58dbd204bb753570581b610790fffe9d1096652ca35df7c04f56400",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:0294c4a52eb5800260923f21346f20a2f4b275548843f74b12d0ab1727b4dbe9",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  },
+  {
+    "path": "/pricing/",
+    "contentKey": "pricing",
+    "title": "Pricing — Claude Humanizer Skill",
+    "description": "Humanize text free in your browser, no sign-up. Paid plans add cloud rewrites: Pro $9.90/mo for 60, Studio $19.90/mo for 200. First month for new customers: $1.",
+    "index": true,
+    "canonical": "/pricing/",
+    "navLabel": "Pricing",
+    "role": "pricing",
+    "routeArchetype": "pricing",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/pricing/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "8e743147f1c03d93f6fe21a3c531281698ed7844b171b853b0ec7c8b879072aa",
+    "requiredStates": [
+      "plans_ready",
+      "checkout_unavailable_or_removed"
+    ],
+    "requiredActions": [
+      "inspect_plan_limits",
+      "select_plan_or_contact"
+    ],
+    "copyContractRef": "copy:81862fbcf474b59fac5af43e2edbaa5742a0677a90e4f925bbe2c235bdd255d3",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Contact — Claude Humanizer Skill",
+    "description": "Write to Claude Humanizer Skill about a wrong result, a missing feature, a billing question or a privacy request. We read every message from the form on this page.",
+    "index": true,
+    "canonical": "/contact/",
+    "navLabel": "Contact",
+    "role": "contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "19f2b013269040d918fd48c4e94e3c2e55a5d2717ea50c6a0273b78de9d34759",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:bb1930b0911271ce21e8fb44681a479b1b8736f8a9cb4fc900dd403a5e58f9be",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Privacy Policy — Claude Humanizer Skill",
+    "description": "What Claude Humanizer Skill keeps: nothing from on-device rewrites, text you send for a cloud rewrite, contact-form messages, and Stripe's payment records.",
+    "index": true,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:368151a733a61e250c6678ac306c8070e5605e6b02329c6dd8d9259de53e6510",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Terms of Service — Claude Humanizer Skill",
+    "description": "The terms for using Claude Humanizer Skill: what you may submit, what the plans commit you to, prohibited uses, and how breaches are handled.",
+    "index": true,
+    "canonical": "/terms/",
+    "navLabel": "Terms",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:56868183c53479a8725bbe73c86d6184255cbb934bae2cab5d5ac31565207cf3",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "Cookie Policy — Claude Humanizer Skill",
+    "description": "The cookies Claude Humanizer Skill sets: what keeps the site working, what Stripe sets during payment, and how to control them in your browser.",
+    "index": true,
+    "canonical": "/cookies/",
+    "navLabel": "Cookie Policy — Claude Humanizer Skill",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:aee6939f973bcb0b9cbc1677ef6e9ad755d666f1968107904f5e8742c526c3f5",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  },
+  {
+    "path": "/refund/",
+    "contentKey": "refund",
+    "title": "Refunds and Cancellations — Claude Humanizer Skill",
+    "description": "How to cancel a Claude Humanizer Skill plan and how refund requests are handled: cancel anytime, keep access to the end of the paid period.",
+    "index": true,
+    "canonical": "/refund/",
+    "navLabel": "Refunds and Cancellations — Claude Humanizer Skill",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:d43102dead31f3d044ee7afc8fb085fb60728755d5c82c164998c249832b90ee",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  }
+],
+  "nav": [
+  {
+    "label": "Humanize Text",
+    "href": "/"
+  },
+  {
+    "label": "Pricing",
+    "href": "/pricing/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#eef1ec",
+  "surface": "#ffffff",
+  "text": "#1c2422",
+  "accent": "#b8273c",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "layoutArchetype": "One content edge down the page: the checker card owns the fi",
+  "navigationModel": "Header keeps brand left with three links ranked by job (Huma",
+  "heroComposition": "One compact headline line directly on the tool frame; the to",
+  "radiusFamily": "Two levels: 14px on the editor card and cards, 10px on contr",
+  "buttonGeometry": "One flat red-pen fill, 10px radius, 48px minimum height; sec",
+  "surfaceTreatment": "Cards and the editor card are solid white fills one tone abo",
+  "backgroundTexture": "None — the cool grey-green paper ground is the material; all",
+  "dataDisplay": "The checker's report is a stat strip (matches, patterns, per",
+  "iconLanguage": "No icon tiles; the only recurring marks are the amber highli",
+  "sectionSequence": [
+    "tool",
+    "how-it-works",
+    "the-patterns",
+    "worked-example",
+    "what-a-skill-is",
+    "honest-limits",
+    "back-to-the-tool"
+  ],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [
+    "Highlight sweep: a flagged phrase takes its amber mark with",
+    "Result stack: the stat strip and pattern list rise 8px into",
+    "Press deepens: the primary button darkens on press rather th"
+  ],
+  "typeScale": 1.4,
+  "headingWeight": 700,
+  "headingCase": "none",
+  "contentMeasure": 72,
+  "maxWidth": 1140,
+  "colors": {
+    "background": "#eef1ec",
+    "surface": "#ffffff",
+    "text": "#1c2422",
+    "accent": "#b8273c",
+    "secondary": "#e9a13b",
+    "gradient": {
+      "angle": 150,
+      "from": "#e8d9d7",
+      "to": "#deb4b7"
+    },
+    "font": "\"Public Sans\", -apple-system, \"Segoe UI\", sans-serif",
+    "headingFont": "\"Literata\", Georgia, serif"
+  },
+  "variantDefaults": {
+    "hero": "one compact title line directly on the ground, no lede above",
+    "tool": "one bounded editor card on the page ground: white surface, 1",
+    "cards": "margin-annotation cards shaped by tone steps and an amber to",
+    "table": "desktop real table with row lines and hover tint; phones tak",
+    "faq": "collapsed, first question open, answers never restate a fact",
+    "actions": "one closing link in the tool's own verb ('Check your draft n"
+  },
+  "aestheticDirection": "red pen & highlighter — the editor's markup desk",
+  "customDialect": {
+    "space": {
+      "related": 1,
+      "group": 1.1,
+      "section": 1.15
+    },
+    "headingTracking": "-0.01em",
+    "displayFloorBoost": 1.1,
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 0.9,
+      "distance": 1,
+      "ease": "cubic-bezier(0.3,0,0.2,1)"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "Your draft, without the tells.",
+    "lede": "Paste your Claude draft and see every AI pattern it trips, checked in your browser, fixed line by line."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "tool",
+        "emphasis": "lead",
+        "capability": "contact-message"
+      },
+      {
+        "type": "hero",
+        "variant": "one compact title line naming the tool, sitting directly on",
+        "source": "tool",
+        "emphasis": "lead"
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 7,
+            "children": [
+              {
+                "type": "steps",
+                "variant": "three plainly numbered steps a beginner follows in order, nu",
+                "source": "how-it-works"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "span": 5,
+            "children": [
+              {
+                "type": "media",
+                "variant": "the one photograph of a writer marking up a draft, set to th",
+                "source": "how-it-works"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "group",
+        "children": [
+          {
+            "type": "cards",
+            "variant": "pattern cards shaped as margin annotations: amber top edge,",
+            "source": "patterns-summary"
+          }
+        ]
+      },
+      {
+        "type": "group",
+        "children": [
+          {
+            "type": "table",
+            "variant": "the product's own output as a real before/after table: origi",
+            "source": "example",
+            "mobilePresentation": "cards"
+          }
+        ]
+      },
+      {
+        "type": "prose",
+        "source": "what-is-a-skill"
+      },
+      {
+        "type": "group",
+        "children": [
+          {
+            "type": "prose",
+            "variant": "honest limits as quiet prose, the no-detector-evasion line s",
+            "source": "limitations"
+          }
+        ]
+      },
+      {
+        "type": "actions",
+        "variant": "closing band whose one link says the tool's own verb, 'Check",
+        "source": "start"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "tool",
+          "emphasis": "lead",
+          "capability": "contact-message"
+        },
+        {
+          "type": "hero",
+          "variant": "one compact title line 'Humanize Text', nothing above the to",
+          "source": "tool",
+          "emphasis": "lead"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "steps",
+                  "variant": "three plainly numbered steps",
+                  "source": "how-it-works"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "media",
+                  "variant": "the one photograph, column width, small credit caption",
+                  "source": "how-it-works"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "children": [
+            {
+              "type": "cards",
+              "variant": "margin-annotation cards with an amber top edge, no icons",
+              "source": "patterns-summary"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "children": [
+            {
+              "type": "table",
+              "variant": "before/after table drawn from the tool's own output",
+              "source": "example",
+              "mobilePresentation": "cards"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "source": "what-is-a-skill"
+        },
+        {
+          "type": "group",
+          "children": [
+            {
+              "type": "prose",
+              "variant": "honest limits, one warning alert for the no-detector-evasion",
+              "source": "limitations"
+            }
+          ]
+        },
+        {
+          "type": "actions",
+          "variant": "closing link 'Check your draft now' back to this page's tool",
+          "source": "start"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/pricing/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "one headline line naming pricing, no essay",
+          "source": "plans",
+          "emphasis": "lead"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "cards",
+              "variant": "four plan cards side by side — Free, Pro, Pro yearly, Studio",
+              "source": "plans",
+              "span": 12,
+              "collapse": "stack"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "variant": "plan comparison table with grouped rows and the recommended",
+          "source": "comparison",
+          "mobilePresentation": "cards"
+        },
+        {
+          "type": "statusStrip",
+          "variant": "one quiet verified trust line below the cards",
+          "source": "trust"
+        },
+        {
+          "type": "faq",
+          "variant": "collapsed, first question open; answers never restate a pric",
+          "source": "faq"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "one headline line naming Contact",
+          "source": "what-to-write",
+          "emphasis": "lead"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "form",
+              "variant": "the working message form, first thing the eye lands on, with",
+              "source": "what-to-write",
+              "span": 7,
+              "capability": "contact-message",
+              "children": [
+                {
+                  "type": "input",
+                  "label": "Your email",
+                  "name": "email",
+                  "required": true,
+                  "inputType": "email"
+                },
+                {
+                  "type": "textarea",
+                  "label": "Your message",
+                  "name": "message",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 5,
+              "sticky": true,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "what to send and when to expect an answer, as a quiet sideba",
+                  "source": "what-to-write"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "variant": "honest boundary, quieter than the form",
+          "source": "what-we-cannot-help"
+        },
+        {
+          "type": "statusStrip",
+          "variant": "one quiet line saying when replies go out",
+          "source": "response"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [
+  {
+    "id": "contact-message",
+    "title": "Send a message to the site",
+    "summary": "Clean up and pass the contact form's message to the site's contact handler.",
+    "operation": "text-transform",
+    "params": {
+      "pipeline": [
+        "collapse-whitespace"
+      ],
+      "sourceInput": "message"
+    },
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "The message and reply address are used only to answer the visitor.",
+    "inputs": [
+      {
+        "id": "email",
+        "kind": "text",
+        "label": "Your email",
+        "required": true
+      },
+      {
+        "id": "message",
+        "kind": "text",
+        "label": "Your message",
+        "required": true
+      }
+    ],
+    "outputs": [
+      {
+        "kind": "text",
+        "label": "Sent confirmation"
+      }
+    ],
+    "states": {
+      "idle": "Form fields empty, send button reads 'Send message'",
+      "working": "Button shows 'Sending…'",
+      "success": "Status line under the form says the message was sent and when to expect a reply",
+      "error": "Status line names what is missing or wrong",
+      "empty": "Same as idle"
+    },
+    "validation": [
+      {
+        "id": "email-format",
+        "rule": "email matches a plain address pattern",
+        "message": "Enter a valid email so we can reply."
+      },
+      {
+        "id": "message-length",
+        "rule": "message is at least 10 characters",
+        "message": "Tell us a little more so we can help."
+      }
+    ],
+    "limits": {
+      "maxInputBytes": 20000,
+      "notes": "Message text is collapsed to single whitespace client-side before sending."
+    },
+    "telemetry": [
+      "contact-submit"
+    ]
+  }
+],
+  "toolSpecs": [],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":["text-transform"],"requiresAuth":true,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in"],"reviewPricing":true},
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "46c49570d28c5fcd6a2b4b3123d079b2aa4637dc005f7777779c390690aa39ab",
+  "assetPlan": [
+  {
+    "path": "/images/marked-up-draft.png",
+    "subject": "A writer marking up a printed draft with a red pen at a desk",
+    "purpose": "",
+    "alt": "A writer's hand making red-pen corrections on a printed page of text",
+    "source": "https://images.pexels.com/photos/7967587/pexels-photo-7967587.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/woman-using-highlighter-while-reading-a-script-7967587/",
+    "license": "pexels-license",
+    "attribution": "Ron Lach via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/",
+    "sectionId": "how-it-works",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": "Set at the column's width beside the steps, given a cool grey cast so it sits inside the paper ground and a thin amber underline crop at its top edge, so the ph",
+    "shape": "a soft-cornered rectangle with a slight top-edge crop, no frame",
+    "caption": "Editing for the human voice is done line by line, the way an editor marks a page."
+  },
+  {
+    "path": "/images/entities/pattern-tell-then-show.svg",
+    "subject": "Tell-then-show",
+    "purpose": "",
+    "alt": "Tell-then-show",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "pattern-tell-then-show",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/pattern-rule-of-three.svg",
+    "subject": "Rule of three",
+    "purpose": "",
+    "alt": "Rule of three",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "pattern-rule-of-three",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/pattern-em-dash.svg",
+    "subject": "Em-dash chains",
+    "purpose": "",
+    "alt": "Em-dash chains",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "pattern-em-dash",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/pattern-not-x-but-y.svg",
+    "subject": "Not X, but Y",
+    "purpose": "",
+    "alt": "Not X, but Y",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "pattern-not-x-but-y",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/pattern-closing-summary.svg",
+    "subject": "Neat closing summary",
+    "purpose": "",
+    "alt": "Neat closing summary",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "pattern-closing-summary",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/pattern-uniform-rhythm.svg",
+    "subject": "Uniform sentence rhythm",
+    "purpose": "",
+    "alt": "Uniform sentence rhythm",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "pattern-uniform-rhythm",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/pattern-inflated-verbs.svg",
+    "subject": "Inflated verbs",
+    "purpose": "",
+    "alt": "Inflated verbs",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "pattern-inflated-verbs",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/pattern-hollow-superlatives.svg",
+    "subject": "Hollow superlatives",
+    "purpose": "",
+    "alt": "Hollow superlatives",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "pattern-hollow-superlatives",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/pattern-question-opener.svg",
+    "subject": "Rhetorical question opener",
+    "purpose": "",
+    "alt": "Rhetorical question opener",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "pattern-question-opener",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/pattern-parallel-headers.svg",
+    "subject": "Perfectly parallel headers",
+    "purpose": "",
+    "alt": "Perfectly parallel headers",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "pattern-parallel-headers",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/humanize-text-in-your-browser.svg",
+    "subject": "Humanize text in your browser",
+    "purpose": "",
+    "alt": "Humanize text in your browser",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Humanize text in your browser",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/cloud-rewrites-per-month.svg",
+    "subject": "Cloud rewrites per month",
+    "purpose": "",
+    "alt": "Cloud rewrites per month",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Cloud rewrites per month",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/full-passage-rewrite-by-a-stronger-cloud-model.svg",
+    "subject": "Full-passage rewrite by a stronger cloud model",
+    "purpose": "",
+    "alt": "Full-passage rewrite by a stronger cloud model",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Full-passage rewrite by a stronger cloud model",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/first-month-for-1-new-customers.svg",
+    "subject": "First month for $1 (new customers)",
+    "purpose": "",
+    "alt": "First month for $1 (new customers)",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "First month for $1 (new customers)",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/sign-up-required.svg",
+    "subject": "Sign-up required",
+    "purpose": "",
+    "alt": "Sign-up required",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Sign-up required",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#eef1ec;--surface:#ffffff;--text:#1c2422;--muted:#4c5a55;--accent:#b8273c;--accent-deep:#a11f33;--accent-press:#931b2e;--on-accent:#ffffff;--secondary:#e9a13b;--mark:#f6cf7a;--radius:14px;--radius-control:10px}\nbody{margin:0;background:var(--background);color:var(--text);font-family:\"Public Sans\",-apple-system,\"Segoe UI\",sans-serif;font-size:16px;line-height:1.6}\nh1,h2,h3{font-family:\"Literata\",Georgia,serif;font-weight:700;letter-spacing:-0.01em;line-height:1.15;text-wrap:balance;margin:0}\na{color:var(--accent);text-decoration:underline;text-underline-offset:2px}\na:hover{color:var(--accent-deep)}\n \n.ss-header{background:var(--surface)}\n.ss-nav a{color:var(--text);text-decoration:none;font-weight:600;font-size:16px}\n.ss-nav a:hover{color:var(--accent-deep);text-decoration:underline}\n.ss-nav .ss-cta{background:var(--accent);color:var(--on-accent);border-radius:var(--radius-control);padding:10px 18px;min-height:44px;display:inline-flex;align-items:center}\n.ss-nav .ss-cta:hover{background:var(--accent-deep)}\n.ss-menu-btn{display:none;background:var(--surface);border:1.5px solid var(--muted);border-radius:var(--radius-control);min-height:44px;min-width:44px;padding:0 12px;font:inherit;font-weight:600;cursor:pointer}\n@media(max-width:900px){.ss-nav a:not(.ss-cta){display:none}.ss-menu-btn{display:inline-flex}.ss-header-row{gap:14px}}\n.ss-menu-btn:hover{background:var(--background)}\n.ss-menu-btn:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}\n \n.ss-tool{background:var(--surface);border:1.5px solid var(--muted);border-radius:var(--radius);padding:20px}\ntextarea.ss-input,input.ss-input,select.ss-input{width:100%;background:#fff;border:1.5px solid var(--muted);border-radius:var(--radius-control);color:var(--text);font:inherit;padding:10px 14px;min-height:44px}\ntextarea.ss-input{min-height:180px;resize:vertical;line-height:1.5}\ntextarea.ss-input:hover,input.ss-input:hover,select.ss-input:hover{border-color:var(--text)}\ntextarea.ss-input:focus,input.ss-input:focus,select.ss-input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(184,39,60,.18)}\nselect.ss-input{appearance:none;padding-right:36px;position:relative}\nselect.ss-input::after{content:\"\";position:absolute;right:16px;top:50%;width:8px;height:8px;border-right:2px solid var(--text);border-bottom:2px solid var(--text);transform:translateY(-70%) rotate(45deg);pointer-events:none}\nbutton.ss-primary{background:var(--accent);color:var(--on-accent);border:none;border-radius:var(--radius-control);font:inherit;font-weight:600;font-size:16px;min-height:48px;padding:12px 28px;cursor:pointer}\nbutton.ss-primary:hover{background:var(--accent-deep)}\nbutton.ss-primary:active{background:var(--accent-press);box-shadow:inset 0 2px 4px rgba(0,0,0,.25)}\nbutton.ss-primary[aria-disabled=\"true\"]{opacity:.45;cursor:not-allowed}\n.ss-link{background:none;border:none;color:var(--accent);text-decoration:underline;cursor:pointer;font:inherit;font-weight:600;padding:8px 2px;min-height:24px}\n.ss-link:hover{color:var(--accent-deep);text-decoration-thickness:2px}\n.ss-link:active{color:var(--accent-press);background:var(--background)}\n.ss-tool-more summary{font-weight:600;cursor:pointer;color:var(--muted);min-height:44px;display:flex;align-items:center}\n.ss-tool-more summary:hover{color:var(--text)}\n \n.mark{background:var(--mark);border-radius:2px;padding:0 3px;box-decoration-break:clone;-webkit-box-decoration-break:clone}\n.margin-chip{background:var(--accent);color:var(--on-accent);font-size:13px;font-weight:600;border-radius:4px 4px 4px 0;padding:2px 8px}\n \nol.steps{list-style:none;margin:0;padding:0}\nol.steps li{counter-increment:step;padding:14px 0;display:flex;gap:14px}\nol.steps li::before{content:counter(step);font-family:\"Literata\",Georgia,serif;font-weight:700;color:var(--accent);font-size:18px;min-width:20px}\n.ss-pattern-list{list-style:none;margin:14px 0 0;padding:0}\n.ss-pattern-list li{padding:12px 0;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}\n.ss-alert{background:var(--surface);border-left:4px solid var(--secondary);border-radius:0 var(--radius) var(--radius) 0;padding:14px 18px;font-size:15px}\nbutton.ss-primary, .ss-closing{transition:background .18s cubic-bezier(0.3,0,0.2,1)}\n@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}",
+  "qualityData": {"cloudUploads":true,"retentionDays":0,"donation":false,"uploadNotice":{"notice":"Uploaded files are used for this job only and deleted when it finishes.","optOut":""}},
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "contact-message"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Literata:wght@400;700&display=swap"],
+  "ogImage": "/images/marked-up-draft.png",
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Product",
+    "links": [
+      {
+        "label": "Humanize Text",
+        "href": "/"
+      },
+      {
+        "label": "Pricing",
+        "href": "/pricing/"
+      }
+    ]
+  },
+  {
+    "title": "Help",
+    "links": [
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      },
+      {
+        "label": "Refunds and Cancellations",
+        "href": "/refund/"
+      }
+    ]
+  },
+  {
+    "title": "Legal",
+    "links": [
+      {
+        "label": "Privacy Policy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms of Service",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookie Policy",
+        "href": "/cookies/"
+      }
+    ]
+  }
+],
+  "footerNote": "An independent tool run by its owner — not affiliated with or endorsed by Anthropic. The checker shows AI writing patterns; it does not promise, or try, to pass AI detectors."
+}

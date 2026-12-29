@@ -1,0 +1,51 @@
+{
+  "title": "Privacy Policy — Claude Humanizer Skill",
+  "description": "What Claude Humanizer Skill keeps: nothing from on-device rewrites, text you send for a cloud rewrite, contact-form messages, and Stripe's payment records.",
+  "h1": "Privacy Policy",
+  "heroText": "This policy states what the site collects, where each kind of data goes, and how to have it removed. It was last updated 2026-12-29.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-we-collect",
+      "title": "What we collect",
+      "body": "Three kinds, no more.",
+      "items": [
+        {
+          "title": "On-device work: nothing",
+          "body": "The free rewrite runs in your browser on your own device. The text and the result never leave it and are never uploaded."
+        },
+        {
+          "title": "Cloud rewrites: the text you send",
+          "body": "A paid cloud rewrite sends your input to the site's server, which passes it to the stronger cloud model to produce the result. Only text needed for that rewrite is sent."
+        },
+        {
+          "title": "Contact messages",
+          "body": "What you write through the contact form is kept so the owner can answer it. Include only what you are comfortable sending."
+        }
+      ]
+    },
+    {
+      "id": "payments",
+      "title": "Payments",
+      "body": "Payments are processed by Stripe. Card details go to Stripe and are not stored by this site. Stripe keeps the records a subscription needs: the plan, the charge amount and the date."
+    },
+    {
+      "id": "cookies-and-controls",
+      "title": "Cookies and your controls",
+      "body": "The cookies this site sets are listed on [the cookie page](/cookies/). To have your contact messages or account deleted, write through the [contact form](/contact/) and say which address the data is tied to."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Privacy Policy",
+    "author": {
+      "@type": "Organization",
+      "name": "Claude Humanizer Skill"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Claude Humanizer Skill"
+    }
+  }
+}

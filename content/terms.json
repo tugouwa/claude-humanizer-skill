@@ -1,0 +1,47 @@
+{
+  "title": "Terms of Service — Claude Humanizer Skill",
+  "description": "The terms for using Claude Humanizer Skill: what you may submit, what the plans commit you to, prohibited uses, and how breaches are handled.",
+  "h1": "Terms of Service",
+  "heroText": "These terms govern your use of Claude Humanizer Skill. Last updated 2026-12-29.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "your-content",
+      "title": "Your content",
+      "body": "You must own the text you submit or hold a licence to use it, and you keep responsibility for what you publish after rewriting it. Submitting text you have no right to use is a breach: it can lead to suspension of your account, termination without refund of the current period, and a block on future sign-ups."
+    },
+    {
+      "id": "prohibited-use",
+      "title": "Prohibited use",
+      "body": "Do not use the tool on content that is illegal, harassing, deceptive, or that infringes someone's rights, and do not resell access to the tool. Reports of misuse go through the [contact form](/contact/); the owner reviews each one and applies the measures in the previous section. Humanizing text you wrote with an assistant is a normal use; presenting machine-written work where its origin matters (graded coursework, for example) is your judgement and your responsibility, not a service we provide."
+    },
+    {
+      "id": "subscriptions",
+      "title": "Subscriptions and billing",
+      "body": "Paid plans renew until cancelled. Cancellation stops the next charge and keeps your plan until the end of the period paid for. The $1 first month is a new-customer price that steps up to the regular monthly price afterward; both are shown before you buy. Refunds follow [the refund and cancellation policy](/refund/). Prices are in US dollars and processed by Stripe."
+    },
+    {
+      "id": "independence",
+      "title": "Independence",
+      "body": "Claude Humanizer Skill is an independent site run by its owner. It is not affiliated with, sponsored by, or endorsed by Anthropic. Claude, Claude.ai and Claude Code are names of Anthropic's products, used here to describe the text the tool is built for. The tool and this site's terms may change; the terms in force when you bought a plan govern that plan for its paid period."
+    },
+    {
+      "id": "liability",
+      "title": "No warranty",
+      "body": "The tool is provided as is. It rewrites text; it does not guarantee any outcome with a detector, a publisher or a grader, and the site is not liable for decisions made on the strength of a rewrite."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Terms of Service",
+    "author": {
+      "@type": "Organization",
+      "name": "Claude Humanizer Skill"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Claude Humanizer Skill"
+    }
+  }
+}
