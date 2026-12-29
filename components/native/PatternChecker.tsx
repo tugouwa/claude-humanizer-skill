@@ -69,7 +69,7 @@ export function PatternChecker({ strings, patternMeta, pricingHref }: Props) {
     [draft],
   );
   const ready = words >= MIN_WORDS;
-  const state = busy ? "working" : report ? "result" : "empty";
+  const state = busy ? "working" : error ? "error" : report ? "success" : "empty";
   const stale = report != null && checkedDraft !== draft.trim();
 
   function runCheck() {
@@ -248,7 +248,7 @@ export function PatternChecker({ strings, patternMeta, pricingHref }: Props) {
           className="ss-result"
           ref={resultRef}
           data-tool-output=""
-          data-state="result"
+          data-state="success"
           data-shipsite-sample={isSample ? "" : undefined}
         >
           <h3 className="ss-result-title">{strings.tool.resultTitle}</h3>
